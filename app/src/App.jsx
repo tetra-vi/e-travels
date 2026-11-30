@@ -1,6 +1,7 @@
 import { Route, Routes, useLocation } from 'react-router-dom'
 import { Footer, Navbar, ScrollToTop } from './components/Layout.jsx'
 import { WhatsAppButton, useScrollReveal } from './components/Motion.jsx'
+import Intro from './components/Intro.jsx'
 import Home from './pages/Home.jsx'
 import Explore from './pages/Explore.jsx'
 import TourDetail from './pages/TourDetail.jsx'
@@ -17,6 +18,7 @@ export default function App() {
   useScrollReveal()
   return (
     <>
+      <Intro />
       <ScrollToTop />
       <Navbar />
       {/* key on pathname re-triggers the page-enter animation on navigation */}

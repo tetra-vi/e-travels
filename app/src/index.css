@@ -714,3 +714,53 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ===== Landing intro ===== */
+.intro {
+  position: fixed; inset: 0; z-index: 200; display: grid; place-content: center; justify-items: center; gap: 18px;
+  background: var(--bg); cursor: pointer; overflow: hidden;
+  transition: transform .7s cubic-bezier(.76,0,.24,1), border-radius .7s cubic-bezier(.76,0,.24,1);
+}
+.intro--exit { transform: translateY(-100%); border-radius: 0 0 50% 50% / 0 0 18% 18%; }
+.intro__glow { position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(255,150,80,.28), transparent 55%); animation: fade .8s ease both; pointer-events: none; }
+.intro--exit .intro__brand, .intro--exit .intro__stage { transform: translateY(-40px); opacity: 0; transition: transform .5s ease, opacity .4s ease; }
+
+.intro__stage { position: relative; width: 400px; height: 140px; }
+.intro__route { position: absolute; inset: 0; overflow: visible; }
+.intro__dots { stroke: var(--brand); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 0.5 9; }
+.intro__draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: intro-draw 1.2s cubic-bezier(.45,0,.25,1) .15s forwards; }
+.intro__start { fill: var(--brand); animation: pop .4s cubic-bezier(.3,1.6,.5,1) both; }
+.intro__plane {
+  position: absolute; left: 0; top: 0; width: 38px; height: 38px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--brand); color: #fff; box-shadow: 0 8px 20px rgba(242,107,29,.4);
+  offset-path: path('M10 120 C 90 120, 110 30, 200 40 S 330 110, 390 22'); offset-rotate: auto; offset-distance: 0%;
+  animation: intro-fly 1.2s cubic-bezier(.45,0,.25,1) .15s both, intro-plane-out .3s ease 1.35s forwards;
+}
+.intro__plane svg { transform: rotate(45deg); }
+.intro__pin { position: absolute; left: 390px; top: 22px; translate: -50% -100%; color: var(--brand); opacity: 0; animation: intro-pin .5s cubic-bezier(.3,1.6,.5,1) 1.3s forwards; }
+
+.intro__brand { display: flex; align-items: center; gap: 12px; font-size: 2.6rem; letter-spacing: -0.03em; font-weight: 600; }
+.intro__mark { width: 54px; height: 54px; border-radius: 17px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, var(--brand-2), var(--brand)); box-shadow: 0 10px 24px rgba(242,107,29,.35); opacity: 0; animation: intro-mark .6s cubic-bezier(.3,1.6,.5,1) 1.35s forwards; }
+.intro__word { display: inline-flex; overflow: hidden; padding-bottom: 4px; }
+.intro__word span { display: inline-block; transform: translateY(110%); animation: intro-letter .5s cubic-bezier(.2,.8,.2,1) calc(1.45s + var(--i) * 45ms) forwards; }
+.intro__word b { font-weight: 800; color: var(--brand); display: inline-flex; }
+.intro__tag { color: var(--muted); font-weight: 600; letter-spacing: .04em; opacity: 0; animation: rise .6s ease 1.95s forwards; }
+.intro__bar { position: absolute; left: 50%; bottom: 48px; width: 120px; height: 3px; translate: -50% 0; border-radius: 3px; background: var(--line); overflow: hidden; }
+.intro__bar span { display: block; height: 100%; background: var(--brand); transform-origin: left; animation: dot-fill 2.5s linear forwards; }
+
+@keyframes intro-draw { to { stroke-dashoffset: 0; } }
+@keyframes intro-fly { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+@keyframes intro-plane-out { to { transform: scale(0); opacity: 0; } }
+@keyframes intro-pin { from { opacity: 0; transform: translateY(-14px) scale(.6); } to { opacity: 1; transform: none; } }
+@keyframes intro-mark { from { opacity: 0; transform: scale(.4) rotate(-30deg); } to { opacity: 1; transform: rotate(-8deg); } }
+@keyframes intro-letter { to { transform: none; } }
+
+/* Hold the hero's own entrance until the curtain lifts */
+.is-intro body { overflow: hidden; }
+.is-intro .hero__copy > *, .is-intro .hero__window, .is-intro .float-card, .is-intro .hero__search { animation-play-state: paused; }
+
+@media (max-width: 680px) {
+  .intro__stage { transform: scale(.78); margin: -15px 0; }
+  .intro__brand { font-size: 2rem; }
+  .intro__mark { width: 44px; height: 44px; border-radius: 14px; }
+}
