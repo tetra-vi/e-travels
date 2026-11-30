@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon.jsx'
+import { img } from '../data/catalog.js'
 
 export default function About() {
   return (
@@ -19,8 +20,8 @@ export default function About() {
             <Link to="/plan" className="btn btn--primary">Plan a trip with us <Icon name="arrow" size={16} /></Link>
           </div>
           <div className="about__imgs">
-            <img src="/img/galle-2.jpg" alt="Galle Fort" />
-            <img src="/img/dambulla.jpg" alt="Golden temple at Dambulla" />
+            <img src={img('galle-2')} alt="Galle Fort" />
+            <img src={img('dambulla')} alt="Golden temple at Dambulla" />
           </div>
         </div>
       </div>

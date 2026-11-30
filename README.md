@@ -28,7 +28,16 @@ npm run dev       # http://localhost:5173
 | `npm run preview` | Serve the production build locally |
 | `npm run lint` | Lint with oxlint |
 
-> When deploying, set up SPA fallback (serve `index.html` for unknown paths) so deep links like `/tour/yala-leopard-safari` work.
+## Deployment (GitHub Pages)
+
+The site deploys automatically to **https://tetra-vi.github.io/e-travels/** on every push to `main`, using `.github/workflows/deploy.yml`.
+
+One-time setup: in the GitHub repo, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+
+How it works:
+- The workflow builds `app/` with `BASE_PATH=/<repo-name>/`, so asset, image and router paths include the sub-folder.
+- `dist/index.html` is copied to `404.html`, which makes deep links like `/e-travels/tour/yala-leopard-safari` load the app.
+- To deploy at a domain root instead (custom domain, Netlify, Vercel…), build without `BASE_PATH`. It defaults to `/`. If the host isn't GitHub Pages, configure its SPA fallback to serve `index.html` for unknown paths.
 
 ## Pages
 

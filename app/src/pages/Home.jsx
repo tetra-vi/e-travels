@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import Icon from '../components/Icon.jsx'
 import SearchBar from '../components/SearchBar.jsx'
 import TourCard, { Stars } from '../components/TourCard.jsx'
-import { categories, destinations, testimonials, tours } from '../data/catalog.js'
+import { categories, destinations, img, testimonials, tours } from '../data/catalog.js'
 import { useStore } from '../context/StoreContext.jsx'
 import ContactSection from '../components/ContactSection.jsx'
 
@@ -51,7 +51,7 @@ export default function Home() {
           </div>
           <div className="hero__visual">
             <div className="hero__window">
-              <img src="/img/sigiriya-aerial.jpg" alt="Aerial view of Sigiriya Lion Rock" />
+              <img src={img('sigiriya-aerial')} alt="Aerial view of Sigiriya Lion Rock" />
             </div>
             <div className="float-card float-card--top">
               <span className="float-card__icon"><Icon name="plane" size={18} fill="currentColor" strokeWidth={0} /></span>
@@ -59,7 +59,7 @@ export default function Home() {
               <b>Sigiriya Lion Rock</b>
             </div>
             <div className="float-card float-card--bottom">
-              <img src="/img/leopard.jpg" alt="" />
+              <img src={img('leopard')} alt="" />
               <div>
                 <b>Yala leopard safari</b>
                 <Stars rating={4.7} count={1295} size={12} />
@@ -147,7 +147,7 @@ export default function Home() {
         <div className="container split">
           <Link to={`/tour/${featured.id}`} className="feature reveal">
             <div className="feature__media">
-              <img src="/img/train.jpg" alt="Hill country train" />
+              <img src={img('train')} alt="Hill country train" />
             </div>
             <div className="feature__body">
               <span className="eyebrow">Featured package</span>
@@ -225,7 +225,7 @@ export default function Home() {
       <section className="section">
         <div className="container">
           <div className="cta reveal">
-            <img src="/img/little-adams.jpg" alt="" />
+            <img src={img('little-adams')} alt="" />
             <div className="cta__content">
               <span className="eyebrow eyebrow--light">Tailor-made holidays</span>
               <h2>Ready for your Sri Lankan journey?</h2>
@@ -248,7 +248,7 @@ function Newsletter() {
   const [done, setDone] = useState(false)
   return (
     <div className="newsletter reveal" style={{ '--d': '100ms' }}>
-      <img src="/img/mirissa.jpg" alt="" />
+      <img src={img('mirissa')} alt="" />
       <div className="newsletter__body">
         <h3>Your next adventure might be one email away.</h3>
         <p>Seasonal deals, festival calendars and insider guides to Sri Lanka.</p>

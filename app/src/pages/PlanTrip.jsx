@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon.jsx'
-import { categories, destinations } from '../data/catalog.js'
+import { categories, destinations, img } from '../data/catalog.js'
 
 const budgets = ['Budget', 'Comfort (3–4★)', 'Luxury (5★ & boutique)']
 
@@ -41,7 +41,7 @@ export default function PlanTrip() {
             <li><span>2</span><div><b>Receive your itinerary</b><small>Within 24 hours, refined until it’s perfect</small></div></li>
             <li><span>3</span><div><b>Book & relax</b><small>Pay a small deposit; we handle the rest</small></div></li>
           </ul>
-          <img src="/img/tea-picking.jpg" alt="Tea plantation in Nuwara Eliya" className="plan__img" />
+          <img src={img('tea-picking')} alt="Tea plantation in Nuwara Eliya" className="plan__img" />
         </div>
 
         <form className="card form" onSubmit={(e) => { e.preventDefault(); setSent(true) }}>

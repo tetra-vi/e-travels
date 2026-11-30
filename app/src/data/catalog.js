@@ -1,5 +1,6 @@
 // Mock catalogue for the frontend. Replace with API data later.
-const img = (name) => `/img/${name}.jpg`
+// BASE_URL keeps images working when the site is served from a sub-path (GitHub Pages)
+export const img = (name) => `${import.meta.env.BASE_URL}img/${name}.jpg`
 
 export const categories = [
   { id: 'culture', name: 'Culture & Heritage', short: 'Culture', icon: 'temple', blurb: 'Ancient kingdoms and sacred sites' },
