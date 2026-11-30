@@ -6,10 +6,23 @@ import { useStore } from '../context/StoreContext.jsx'
 const fmtDate = (d) => new Date(d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
 
 export default function Cart() {
-  const { cart, removeFromCart, clearCart, price } = useStore()
+  const { cart, removeFromCart, clearCart, price, profile, setProfile, addBooking } = useStore()
   const [step, setStep] = useState('cart') // cart | details | done
   const [ref, setRef] = useState('')
+  const [form, setForm] = useState(() => ({ firstName: '', lastName: '', email: '', phone: '', pickup: '', ...profile }))
   const total = cart.reduce((s, i) => s + i.total, 0)
+  const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }))
+
+  const confirm = (e) => {
+    e.preventDefault()
+    const newRef = 'EZY-' + Math.random().toString(36).slice(2, 8).toUpperCase()
+    const traveller = { ...form }
+    addBooking({ ref: newRef, createdAt: new Date().toISOString(), status: 'confirmed', traveller, items: cart })
+    setProfile(traveller)
+    setRef(newRef)
+    clearCart()
+    setStep('done')
+  }
 
   if (step === 'done') {
     return (
@@ -18,8 +31,11 @@ export default function Cart() {
           <div className="success">
             <span className="success__icon"><Icon name="check" size={34} /></span>
             <h1>You’re booked.</h1>
-            <p className="lead">Your reference is <b>{ref}</b>. We’ve emailed your tickets and pickup details.</p>
-            <Link to="/explore" className="btn btn--primary">Keep exploring <Icon name="arrow" size={16} /></Link>
+            <p className="lead">Your reference is <b>{ref}</b>. We’ve emailed your tickets and pickup details, and you’ll find everything under My trips.</p>
+            <div className="success__actions">
+              <Link to="/account" className="btn btn--primary"><Icon name="suitcase" size={16} /> View my trips</Link>
+              <Link to="/explore" className="btn btn--ghost">Keep exploring</Link>
+            </div>
           </div>
         </div>
       </div>
@@ -74,17 +90,17 @@ export default function Cart() {
                 ))}
               </div>
             ) : (
-              <form id="details" className="card form" onSubmit={(e) => { e.preventDefault(); setRef('EZY-' + Math.random().toString(36).slice(2, 8).toUpperCase()); clearCart(); setStep('done') }}>
+              <form id="details" className="card form" onSubmit={confirm}>
                 <h3>Lead traveller</h3>
                 <div className="form__row">
-                  <label className="field"><span>First name</span><input required /></label>
-                  <label className="field"><span>Last name</span><input required /></label>
+                  <label className="field"><span>First name</span><input required autoComplete="given-name" value={form.firstName} onChange={set('firstName')} /></label>
+                  <label className="field"><span>Last name</span><input required autoComplete="family-name" value={form.lastName} onChange={set('lastName')} /></label>
                 </div>
                 <div className="form__row">
-                  <label className="field"><span>Email</span><input type="email" required /></label>
-                  <label className="field"><span>Phone (WhatsApp)</span><input type="tel" required /></label>
+                  <label className="field"><span>Email</span><input type="email" required autoComplete="email" value={form.email} onChange={set('email')} /></label>
+                  <label className="field"><span>Phone (WhatsApp)</span><input type="tel" required autoComplete="tel" value={form.phone} onChange={set('phone')} /></label>
                 </div>
-                <label className="field"><span>Hotel / pickup location in Sri Lanka</span><input placeholder="Optional. You can add this later" /></label>
+                <label className="field"><span>Hotel / pickup location in Sri Lanka</span><input placeholder="Optional. You can add this later" value={form.pickup} onChange={set('pickup')} /></label>
                 <div className="notice">
                   <Icon name="shield" size={18} />
                   <span>This is a demo, so no payment is taken and no card details are asked for.</span>
@@ -95,7 +111,13 @@ export default function Cart() {
           <aside className="card summary">
             <h3>Order summary</h3>
             {cart.map((i) => (
-              <div key={i.key} className="summary__line"><span>{i.title}</span><span>{price(i.total)}</span></div>
+              <div key={i.key} className="summary__line summary__item">
+                <span>
+                  <span className="summary__title">{i.title}</span>
+                  <small className="muted">{fmtDate(i.date)}</small>
+                </span>
+                <span>{price(i.total)}</span>
+              </div>
             ))}
             <div className="summary__line summary__total"><b>Total</b><b>{price(total)}</b></div>
             <small className="muted">All taxes and fees included</small>

@@ -72,8 +72,10 @@ export function Navbar() {
         </nav>
         {pathname !== '/' && (
           <form className="nav__search" onSubmit={submit} role="search">
-            <Icon name="search" size={18} />
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search Sri Lanka" aria-label="Search" />
+            <label htmlFor="nav-q" className="nav__search-btn" title="Search">
+              <Icon name="search" size={18} />
+            </label>
+            <input id="nav-q" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search tours, places…" aria-label="Search" />
           </form>
         )}
         <div className="nav__actions">
@@ -93,6 +95,9 @@ export function Navbar() {
             <Icon name="cart" />
             {cart.length > 0 && <span className="dot">{cart.length}</span>}
           </Link>
+          <Link to="/account" className={`icon-btn ${pathname === '/account' ? 'is-active' : ''}`} aria-label="My trips" title="My trips">
+            <Icon name="user" />
+          </Link>
           <Link to="/plan" className="btn btn--primary btn--sm nav__cta">
             Plan my trip <Icon name="arrow" size={16} />
           </Link>
@@ -109,6 +114,7 @@ export function Navbar() {
             </Link>
           ))}
           <Link to="/wishlist">Wishlist</Link>
+          <Link to="/account">My trips</Link>
           <Link to="/cart">Cart</Link>
         </div>
       )}

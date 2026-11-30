@@ -9,6 +9,7 @@ import Destinations, { DestinationDetail } from './pages/Destinations.jsx'
 import PlanTrip from './pages/PlanTrip.jsx'
 import Wishlist from './pages/Wishlist.jsx'
 import Cart from './pages/Cart.jsx'
+import Account from './pages/Account.jsx'
 import About from './pages/About.jsx'
 import Contact from './pages/Contact.jsx'
 import NotFound from './pages/NotFound.jsx'
@@ -32,6 +33,7 @@ export default function App() {
           <Route path="/plan" element={<PlanTrip />} />
           <Route path="/wishlist" element={<Wishlist />} />
           <Route path="/cart" element={<Cart />} />
+          <Route path="/account" element={<Account />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />

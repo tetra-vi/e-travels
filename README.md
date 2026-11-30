@@ -48,7 +48,8 @@ How it works:
 | `/tour/:id` | Tour or package detail: gallery, highlights, itinerary, inclusions, reviews, booking widget |
 | `/destinations`, `/destinations/:slug` | Destination grid and destination pages |
 | `/plan` | Tailor-made trip request form |
-| `/cart` | Cart → traveller details → confirmation (demo) |
+| `/cart` | Cart → traveller details → confirmation (demo, saves the booking) |
+| `/account` | My trips: upcoming / on now / past / cancelled bookings, booking details, reminders, profile |
 | `/contact` | "Talk to us" contact channels, message form and FAQs |
 | `/wishlist`, `/about` | Saved experiences, company info |
 
