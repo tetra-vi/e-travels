@@ -9,9 +9,9 @@ export default function About() {
         <div className="about">
           <div>
             <span className="eyebrow">About EzyTravels</span>
-            <h1>Local experts. Easy bookings. Unforgettable Sri Lanka.</h1>
-            <p className="lead">We started EzyTravels to make it simple for visitors to discover the real Sri Lanka — from sunrise on Sigiriya to whale watching off Mirissa — with people who call this island home.</p>
-            <p className="muted">Every guide, driver and partner hotel is vetted by our team in Colombo. We support community-run experiences and responsible wildlife tourism, and we’re available around the clock while you travel.</p>
+            <h1>A small team in Colombo, showing people our island.</h1>
+            <p className="lead">We started EzyTravels because friends visiting from abroad kept asking us the same things. Which train do we take? Is Yala worth it? Can you find us a driver who won’t rush? So we started booking those trips for them, and then for their friends.</p>
+            <p className="muted">We’ve met every guide and driver we work with, and we’ve stayed in the hotels we recommend. We try to use family-run places where we can. While you’re travelling, one of us is always on WhatsApp if something goes wrong.</p>
             <div className="stats">
               <div><b>250+</b><small>experiences</small></div>
               <div><b>4.8★</b><small>average rating</small></div>

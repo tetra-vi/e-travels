@@ -159,8 +159,8 @@ export default function Explore() {
             ) : (
               <div className="empty">
                 <Icon name="compass" size={40} />
-                <h3>No experiences match those filters</h3>
-                <p className="muted">Try removing a filter or searching for something else.</p>
+                <h3>Nothing matches those filters</h3>
+                <p className="muted">Try removing one, or search for something else.</p>
                 <button className="btn btn--primary" onClick={() => setParams({}, { replace: true })}>Reset filters</button>
               </div>
             )}

@@ -7,8 +7,8 @@ export default function NotFound() {
       <div className="container">
         <div className="empty">
           <Icon name="compass" size={44} />
-          <h1>Looks like you’ve wandered off the map</h1>
-          <p className="muted">The page you’re looking for doesn’t exist.</p>
+          <h1>We can’t find that page</h1>
+          <p className="muted">It may have moved, or the link might be wrong.</p>
           <Link to="/" className="btn btn--primary">Back to home</Link>
         </div>
       </div>

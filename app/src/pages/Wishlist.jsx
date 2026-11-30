@@ -20,7 +20,7 @@ export default function Wishlist() {
           <div className="empty">
             <Icon name="heart" size={40} />
             <h3>Nothing saved yet</h3>
-            <p className="muted">Tap the heart on any experience to save it for later.</p>
+            <p className="muted">Tap the heart on any tour to save it here.</p>
             <Link to="/explore" className="btn btn--primary">Find things to do</Link>
           </div>
         )}

@@ -17,8 +17,8 @@ export default function Cart() {
         <div className="container narrow">
           <div className="success">
             <span className="success__icon"><Icon name="check" size={34} /></span>
-            <h1>Booking confirmed!</h1>
-            <p className="lead">Your reference is <b>{ref}</b>. E-tickets and pickup details are on their way to your inbox.</p>
+            <h1>You’re booked.</h1>
+            <p className="lead">Your reference is <b>{ref}</b>. We’ve emailed your tickets and pickup details.</p>
             <Link to="/explore" className="btn btn--primary">Keep exploring <Icon name="arrow" size={16} /></Link>
           </div>
         </div>
@@ -33,7 +33,7 @@ export default function Cart() {
           <div className="empty">
             <Icon name="cart" size={40} />
             <h3>Your cart is empty</h3>
-            <p className="muted">Add tours and activities to book them together.</p>
+            <p className="muted">Add a few tours and you can book them all at once.</p>
             <Link to="/explore" className="btn btn--primary">Find things to do</Link>
           </div>
         </div>
@@ -84,10 +84,10 @@ export default function Cart() {
                   <label className="field"><span>Email</span><input type="email" required /></label>
                   <label className="field"><span>Phone (WhatsApp)</span><input type="tel" required /></label>
                 </div>
-                <label className="field"><span>Hotel / pickup location in Sri Lanka</span><input placeholder="Optional — you can add this later" /></label>
+                <label className="field"><span>Hotel / pickup location in Sri Lanka</span><input placeholder="Optional. You can add this later" /></label>
                 <div className="notice">
                   <Icon name="shield" size={18} />
-                  <span>Payment is a demo in this preview — no card details are collected. Your booking will be held and paid later.</span>
+                  <span>This is a demo, so no payment is taken and no card details are asked for.</span>
                 </div>
               </form>
             )}
@@ -109,7 +109,7 @@ export default function Cart() {
             )}
             <ul className="booking__perks">
               <li><Icon name="refresh" size={16} /> Free cancellation on most items</li>
-              <li><Icon name="headset" size={16} /> 24/7 on-island support</li>
+              <li><Icon name="headset" size={16} /> Help on WhatsApp while you travel</li>
             </ul>
           </aside>
         </div>

@@ -2,11 +2,11 @@ import ContactSection from '../components/ContactSection.jsx'
 import Icon from '../components/Icon.jsx'
 
 const faqs = [
-  { q: 'Do I need a visa to visit Sri Lanka?', a: 'Most nationalities need an Electronic Travel Authorisation (ETA) before arrival. We’ll send you the official link and guidance after booking a package.' },
-  { q: 'When is the best time to visit?', a: 'December to April is best for the south and west coasts and hill country; May to September suits the east coast (Arugam Bay, Trincomalee). Sri Lanka is a year-round destination — we’ll plan around the weather.' },
-  { q: 'Can I cancel or change my booking?', a: 'Most experiences offer free cancellation up to 24 hours before the start. Multi-day packages have flexible date changes — the exact policy is shown on each tour page.' },
-  { q: 'Are your guides and drivers licensed?', a: 'Yes. Every guide is licensed by the Sri Lanka Tourism Development Authority, and our vehicles are insured, air-conditioned and regularly inspected.' },
-  { q: 'Can you arrange airport pickup?', a: 'Absolutely. Airport transfers from Bandaranaike International Airport (CMB) are included in all packages and can be added to any booking.' },
+  { q: 'Do I need a visa to visit Sri Lanka?', a: 'Most visitors need an ETA (Electronic Travel Authorisation), which you apply for online before you fly. If you book a package with us, we’ll send you the official link and help if you get stuck.' },
+  { q: 'When is the best time to visit?', a: 'It depends where you want to go. The south and west coasts are best from December to April, and the east coast from May to September. Because the monsoons hit different sides at different times, somewhere is always dry. Tell us your dates and we’ll plan around it.' },
+  { q: 'Can I cancel or change my booking?', a: 'Most day trips can be cancelled for free up to 24 hours before. For round tours we can usually move your dates. Each tour page shows its own policy.' },
+  { q: 'Are your guides and drivers licensed?', a: 'Yes. All our guides are licensed by the Sri Lanka Tourism Development Authority, and our cars are insured and air-conditioned.' },
+  { q: 'Can you arrange airport pickup?', a: 'Yes. Pickup from Colombo airport (CMB) is included in every round tour, and you can add it to any other booking.' },
 ]
 
 export default function Contact() {
@@ -18,8 +18,8 @@ export default function Contact() {
         <section className="section faq">
           <div className="section-head reveal">
             <div>
-              <span className="eyebrow">Quick answers</span>
-              <h2>Frequently asked questions</h2>
+              <span className="eyebrow">Before you ask</span>
+              <h2>Questions we get a lot</h2>
             </div>
           </div>
           <div className="faq__list">

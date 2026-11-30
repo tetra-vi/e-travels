@@ -122,7 +122,7 @@ export function Footer() {
       <div className="container footer__grid">
         <div className="footer__brand">
           <Logo />
-          <p>Sri Lanka tours, activities and tailor-made holidays — booked in minutes, run by local experts.</p>
+          <p>Day trips, safaris and round tours in Sri Lanka, booked and run by a small team in Colombo.</p>
           <div className="footer__social">
             {[
               ['instagram', 'Instagram', '#'],

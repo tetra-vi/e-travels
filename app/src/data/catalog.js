@@ -3,24 +3,24 @@
 export const img = (name) => `${import.meta.env.BASE_URL}img/${name}.jpg`
 
 export const categories = [
-  { id: 'culture', name: 'Culture & Heritage', short: 'Culture', icon: 'temple', blurb: 'Ancient kingdoms and sacred sites' },
-  { id: 'wildlife', name: 'Wildlife & Safari', short: 'Wildlife', icon: 'paw', blurb: 'Leopards, elephants and whales' },
-  { id: 'beach', name: 'Beach & Coast', short: 'Beaches', icon: 'wave', blurb: 'Surf breaks and palm-lined bays' },
-  { id: 'hills', name: 'Hill Country', short: 'Hill Country', icon: 'mountain', blurb: 'Tea estates, trains and waterfalls' },
-  { id: 'adventure', name: 'Adventure', short: 'Adventure', icon: 'compass', blurb: 'Hikes, climbs and sunrise treks' },
-  { id: 'package', name: 'Multi-day Packages', short: 'Packages', icon: 'suitcase', blurb: 'Round tours with stays and driver' },
+  { id: 'culture', name: 'Culture & Heritage', short: 'Culture', icon: 'temple', blurb: 'Old kingdoms, temples, cave paintings' },
+  { id: 'wildlife', name: 'Wildlife & Safari', short: 'Wildlife', icon: 'paw', blurb: 'Leopards, elephants, whales' },
+  { id: 'beach', name: 'Beach & Coast', short: 'Beaches', icon: 'wave', blurb: 'Surfing, snorkelling, long lazy days' },
+  { id: 'hills', name: 'Hill Country', short: 'Hill Country', icon: 'mountain', blurb: 'Tea, trains and cooler air' },
+  { id: 'adventure', name: 'Adventure', short: 'Adventure', icon: 'compass', blurb: 'Early starts, big views' },
+  { id: 'package', name: 'Multi-day Packages', short: 'Packages', icon: 'suitcase', blurb: 'A week or two, all arranged' },
 ]
 
 export const destinations = [
-  { slug: 'sigiriya', name: 'Sigiriya', region: 'Cultural Triangle', image: img('sigiriya'), tagline: 'The Lion Rock fortress in the jungle', description: 'A 5th-century palace on top of a 200 m rock, surrounded by water gardens and frescoes. The heart of Sri Lanka’s Cultural Triangle and the perfect base for Dambulla, Polonnaruwa and Minneriya.' },
-  { slug: 'ella', name: 'Ella', region: 'Hill Country', image: img('nine-arch'), tagline: 'Misty peaks, tea and the Nine Arch Bridge', description: 'A laid-back mountain village with sweeping views, easy hikes to Little Adam’s Peak and Ella Rock, and the famous blue train crossing the Nine Arch Bridge.' },
-  { slug: 'kandy', name: 'Kandy', region: 'Central Province', image: img('kandy'), tagline: 'The last royal capital', description: 'Home of the Temple of the Sacred Tooth Relic, a lake-side old town, botanical gardens and the gateway to the hill country.' },
-  { slug: 'galle', name: 'Galle', region: 'South Coast', image: img('galle'), tagline: 'A Dutch fort by the Indian Ocean', description: 'Wander cobbled lanes inside the UNESCO-listed ramparts, then head to nearby Unawatuna and Jungle Beach.' },
-  { slug: 'mirissa', name: 'Mirissa', region: 'South Coast', image: img('mirissa'), tagline: 'Blue whales and golden sunsets', description: 'One of the best places on earth to see blue whales, with a crescent beach, coconut-tree hill and lively seafood shacks.' },
-  { slug: 'yala', name: 'Yala', region: 'Southeast', image: img('leopard'), tagline: 'Highest leopard density in the world', description: 'Dry jungle, lagoons and rocky outcrops where leopards, sloth bears, elephants and crocodiles roam.' },
-  { slug: 'nuwara-eliya', name: 'Nuwara Eliya', region: 'Hill Country', image: img('tea'), tagline: 'Little England among the tea', description: 'Colonial bungalows, cool climate and endless emerald tea estates — visit a factory and pick leaves with local tea pluckers.' },
-  { slug: 'arugam-bay', name: 'Arugam Bay', region: 'East Coast', image: img('arugam'), tagline: 'Surf capital of the east', description: 'Point breaks for every level, lagoon safaris and a relaxed beach-town vibe from April to October.' },
-  { slug: 'colombo', name: 'Colombo', region: 'Western Province', image: img('colombo'), tagline: 'Where your journey begins', description: 'Street food, colonial architecture, markets and the Lotus Tower — the buzzing commercial capital close to the airport.' },
+  { slug: 'sigiriya', name: 'Sigiriya', region: 'Cultural Triangle', image: img('sigiriya'), tagline: 'A palace on top of a rock', description: 'King Kashyapa built his palace on top of this 200 m rock in the 5th century. You climb past water gardens and old frescoes to reach the ruins at the summit. Most people stay two nights here and visit Dambulla, Polonnaruwa and Minneriya from the same hotel.' },
+  { slug: 'ella', name: 'Ella', region: 'Hill Country', image: img('nine-arch'), tagline: 'Hill walks and the Nine Arch Bridge', description: 'A small hill town that got popular for good reason. Walk up Little Adam’s Peak before breakfast, watch the train cross the Nine Arch Bridge, and spend the evening in one of the cafés on the main street.' },
+  { slug: 'kandy', name: 'Kandy', region: 'Central Province', image: img('kandy'), tagline: 'The old royal capital', description: 'The Temple of the Tooth sits next to the lake in the middle of town. Kandy is also where the hill country starts, so it’s the usual place to catch the train up to Nuwara Eliya and Ella.' },
+  { slug: 'galle', name: 'Galle', region: 'South Coast', image: img('galle'), tagline: 'An old Dutch fort on the sea', description: 'Inside the 17th-century walls you’ll find churches, old warehouses turned into cafés, and a lighthouse. Unawatuna and Jungle Beach are a 15-minute tuk-tuk ride away.' },
+  { slug: 'mirissa', name: 'Mirissa', region: 'South Coast', image: img('mirissa'), tagline: 'Whale watching and a lovely bay', description: 'From November to April, boats leave the harbour early to look for blue whales. The rest of the day is for the beach, and dinner at one of the seafood places on the sand.' },
+  { slug: 'yala', name: 'Yala', region: 'Southeast', image: img('leopard'), tagline: 'The best chance of seeing a leopard', description: 'Dry scrub, lagoons and big rocks, with more leopards per square kilometre than almost anywhere. You’ll also see elephants, crocodiles, peacocks and, if you’re lucky, a sloth bear.' },
+  { slug: 'nuwara-eliya', name: 'Nuwara Eliya', region: 'Hill Country', image: img('tea'), tagline: 'Tea country, and a jumper at night', description: 'The British built this town as a cool escape, and it still feels a bit like one. Visit a working tea factory, walk through the estates, and bring something warm for the evenings.' },
+  { slug: 'arugam-bay', name: 'Arugam Bay', region: 'East Coast', image: img('arugam'), tagline: 'Surf town on the east coast', description: 'Good waves from April to October, from gentle beginner spots to the main point break. When you need a rest from surfing, take a boat out on the lagoon to see crocodiles and birds.' },
+  { slug: 'colombo', name: 'Colombo', region: 'Western Province', image: img('colombo'), tagline: 'Busy, noisy and worth a night', description: 'Most people rush through Colombo, but it’s worth one evening. Eat kottu in Pettah, walk Galle Face Green at sunset, and look at the city from the Lotus Tower.' },
 ]
 
 const commonIncludes = ['Hotel pickup and drop-off', 'English-speaking licensed guide', 'Bottled water']
@@ -33,12 +33,12 @@ export const tours = [
     price: 89, oldPrice: 109, rating: 4.9, reviews: 2184,
     image: img('sigiriya'), gallery: [img('sigiriya'), img('sigiriya-aerial'), img('dambulla'), img('sigiriya-far')],
     badges: ['Bestseller', 'Likely to sell out'], freeCancel: true, skipLine: true,
-    summary: 'Climb the iconic Lion Rock and explore the golden cave temples of Dambulla with a local guide.',
+    summary: 'A full day in the Cultural Triangle: up Sigiriya in the cool of the morning, a home-cooked lunch, then the painted caves at Dambulla.',
     highlights: ['Climb 1,200 steps to the summit palace of Sigiriya', 'See the 1,500-year-old Sigiriya frescoes and Mirror Wall', 'Explore five painted caves at the Dambulla Royal Cave Temple', 'Village lunch with rice & curry in a traditional home'],
     includes: [...commonIncludes, 'Entrance tickets', 'Traditional lunch'], excludes: ['Tips', 'Personal expenses'],
     itinerary: [
       { time: '06:00', title: 'Pickup from your hotel', text: 'Air-conditioned vehicle from Kandy, Habarana or Sigiriya.' },
-      { time: '08:00', title: 'Sigiriya Rock Fortress', text: 'Beat the heat with an early climb through water gardens to the summit.' },
+      { time: '08:00', title: 'Sigiriya Rock Fortress', text: 'Start early, before it gets hot, and climb up through the water gardens.' },
       { time: '12:00', title: 'Village lunch', text: 'Home-cooked rice & curry served on lotus leaves.' },
       { time: '14:00', title: 'Dambulla Cave Temple', text: 'Over 150 Buddha statues and painted ceilings in five caves.' },
       { time: '16:00', title: 'Return', text: 'Drop-off at your hotel.' },
@@ -51,7 +51,7 @@ export const tours = [
     price: 45, rating: 4.8, reviews: 1630,
     image: img('train'), gallery: [img('train'), img('nine-arch'), img('tea'), img('little-adams')],
     badges: ['Top rated'], freeCancel: true,
-    summary: 'Ride one of the world’s most beautiful train journeys through tea country with guaranteed seats.',
+    summary: 'Seven hours of tea estates, tunnels and waterfalls out the window. We book the seats and sort out the transfers at both ends.',
     highlights: ['Reserved 2nd or 1st class observation seats', 'Station transfers on both ends', 'Pass through tea estates, tunnels and waterfalls', 'Snack box with Ceylon tea'],
     includes: ['Reserved train ticket', 'Station transfers', 'Snack box'], excludes: ['Meals', 'Tips'],
     itinerary: [
@@ -67,7 +67,7 @@ export const tours = [
     price: 75, oldPrice: 95, rating: 4.7, reviews: 1295,
     image: img('leopard'), gallery: [img('leopard'), img('elephants')],
     badges: ['Likely to sell out'], freeCancel: true,
-    summary: 'Track leopards, elephants and sloth bears with an expert naturalist tracker.',
+    summary: 'A private jeep, a tracker who has worked in Yala for over ten years, and an early start for the best chance of a leopard.',
     highlights: ['Private 4x4 jeep with pop-up roof', 'Expert tracker with 10+ years in Yala', 'Morning or afternoon safari slots', 'Breakfast box on morning safaris'],
     includes: ['Private safari jeep', 'Park entrance fees', 'Tracker', 'Breakfast box'], excludes: ['Hotel transfer from outside Tissa'],
     itinerary: [
@@ -83,7 +83,7 @@ export const tours = [
     price: 55, rating: 4.6, reviews: 980,
     image: img('whale'), gallery: [img('whale'), img('mirissa'), img('mirissa-2')],
     badges: [], freeCancel: true,
-    summary: 'Head out at dawn to spot blue whales, sperm whales and spinner dolphins.',
+    summary: 'Leave Mirissa harbour at first light to look for blue whales, sperm whales and spinner dolphins.',
     highlights: ['Responsible, licensed operator', 'Marine biologist on board', 'Breakfast and refreshments', 'Free re-trip if no whales are sighted'],
     includes: ['Boat cruise', 'Breakfast', 'Life jackets'], excludes: ['Hotel pickup'],
     itinerary: [
@@ -99,7 +99,7 @@ export const tours = [
     price: 29, rating: 4.8, reviews: 642,
     image: img('galle'), gallery: [img('galle'), img('galle-2'), img('unawatuna')],
     badges: ['New'], freeCancel: true,
-    summary: 'Discover four centuries of history inside the UNESCO-listed Dutch fort with a local storyteller.',
+    summary: 'A relaxed afternoon walk around Galle Fort with someone who grew up inside the walls. Finishes on the ramparts at sunset.',
     highlights: ['Lighthouse, Dutch Reformed Church and old warehouses', 'Stories of Portuguese, Dutch and British eras', 'King coconut stop', 'Sunset on the ramparts'],
     includes: ['Local guide', 'King coconut'], excludes: ['Hotel transfers'],
     itinerary: [
@@ -115,7 +115,7 @@ export const tours = [
     price: 49, rating: 4.7, reviews: 811,
     image: img('kandy'), gallery: [img('kandy'), img('tea-picking')],
     badges: [], freeCancel: true, skipLine: true,
-    summary: 'See the sacred relic temple, Peradeniya gardens and a Kandyan fire-walking dance.',
+    summary: 'The Temple of the Tooth, the botanical gardens at Peradeniya, and an evening dance show with fire-walkers.',
     highlights: ['Temple of the Sacred Tooth Relic', 'Royal Botanical Gardens, Peradeniya', 'Kandyan cultural dance show', 'Gem museum and viewpoint'],
     includes: [...commonIncludes, 'Dance show ticket'], excludes: ['Temple entrance (paid on site)'],
     itinerary: [
@@ -132,7 +132,7 @@ export const tours = [
     price: 69, rating: 4.8, reviews: 402,
     image: img('adams-peak'), gallery: [img('adams-peak'), img('tea')],
     badges: [], freeCancel: true,
-    summary: 'Join pilgrims on a 5,500-step night climb to watch sunrise from a sacred summit.',
+    summary: 'About 5,500 steps in the dark with pilgrims, then sunrise from the top. Hard on the legs, but worth it.',
     highlights: ['Night ascent with experienced guide', 'Sunrise and the peak’s triangle shadow', 'Tea and snacks at the top', 'Return transfer to Hatton or Nuwara Eliya'],
     includes: [...commonIncludes, 'Head torch', 'Snacks'], excludes: ['Breakfast'],
     itinerary: [
@@ -149,7 +149,7 @@ export const tours = [
     price: 59, rating: 4.9, reviews: 733,
     image: img('elephants'), gallery: [img('elephants'), img('sigiriya-far')],
     badges: ['Top rated'], freeCancel: true,
-    summary: 'Watch hundreds of wild elephants gather around the ancient Minneriya reservoir.',
+    summary: 'In the dry season, hundreds of elephants come to drink at the old Minneriya tank. Afternoon is the best time to see them.',
     highlights: ['Afternoon jeep safari', 'Hundreds of elephants in season', 'Naturalist driver', 'Pickup from Sigiriya, Habarana or Dambulla'],
     includes: ['Jeep', 'Park fees', 'Water'], excludes: ['Tips'],
     itinerary: [
@@ -165,7 +165,7 @@ export const tours = [
     price: 39, rating: 4.7, reviews: 318,
     image: img('polonnaruwa'), gallery: [img('polonnaruwa')],
     badges: [], freeCancel: true,
-    summary: 'Pedal between royal palaces, stupas and the giant rock-carved Buddhas of Gal Vihara.',
+    summary: 'The ruins at Polonnaruwa are spread out and flat, so a bike is the easiest way round. Ends at the big rock-cut Buddhas of Gal Vihara.',
     highlights: ['Gal Vihara rock sculptures', 'Royal Palace and Council Chamber', 'Easy flat cycling route', 'Fresh fruit stop'],
     includes: ['Bicycle & helmet', 'Guide', 'Fruit platter'], excludes: ['Entrance ticket'],
     itinerary: [],
@@ -177,7 +177,7 @@ export const tours = [
     price: 35, rating: 4.8, reviews: 921,
     image: img('little-adams'), gallery: [img('little-adams'), img('nine-arch'), img('tea-picking')],
     badges: ['Bestseller'], freeCancel: true,
-    summary: 'A gentle guided hike to Ella’s best viewpoints, timed to see the train cross the bridge.',
+    summary: 'An easy morning walk up Little Adam’s Peak and over to the Nine Arch Bridge, timed so you see a train cross.',
     highlights: ['Little Adam’s Peak panorama', 'Nine Arch Bridge train timing', 'Tea factory visit and tasting'],
     includes: ['Guide', 'Tea tasting'], excludes: ['Hotel pickup'],
     itinerary: [],
@@ -189,7 +189,7 @@ export const tours = [
     price: 25, rating: 4.9, reviews: 287,
     image: img('arugam'), gallery: [img('arugam')],
     badges: [], freeCancel: true,
-    summary: 'Catch your first wave with certified instructors on a beginner-friendly break.',
+    summary: 'Two hours on a gentle beginner wave with a certified instructor. Most people are standing up by the end.',
     highlights: ['ISA-certified instructors', 'Board and rash vest included', 'Max 4 students per instructor'],
     includes: ['Surfboard', 'Rash vest', 'Instructor'], excludes: ['Transport'],
     itinerary: [],
@@ -201,7 +201,7 @@ export const tours = [
     price: 65, rating: 4.6, reviews: 455,
     image: img('unawatuna'), gallery: [img('unawatuna'), img('mirissa-2'), img('galle-2')],
     badges: [], freeCancel: true,
-    summary: 'Snorkel at Jungle Beach, visit a turtle hatchery and see the famous stilt fishermen.',
+    summary: 'Snorkelling at Jungle Beach, a turtle hatchery, the stilt fishermen at Koggala and a boat ride on the Madu river.',
     highlights: ['Jungle Beach snorkelling', 'Kosgoda turtle hatchery', 'Koggala stilt fishermen', 'Madu river boat ride'],
     includes: [...commonIncludes, 'Snorkel gear', 'Boat ride'], excludes: ['Lunch'],
     itinerary: [],
@@ -213,7 +213,7 @@ export const tours = [
     price: 42, rating: 4.9, reviews: 566,
     image: img('colombo'), gallery: [img('colombo')],
     badges: ['New'], freeCancel: true,
-    summary: 'Taste kottu, hoppers and isso vadai while weaving through the city by tuk-tuk.',
+    summary: 'Kottu, hoppers, isso vadai and more, eaten at the stalls locals actually use. You get around by tuk-tuk.',
     highlights: ['10+ tastings', 'Pettah market', 'Galle Face Green at sunset', 'Lotus Tower views'],
     includes: ['All food tastings', 'Tuk-tuk', 'Local host'], excludes: ['Alcohol'],
     itinerary: [],
@@ -226,8 +226,8 @@ export const tours = [
     price: 690, oldPrice: 820, rating: 4.9, reviews: 1204,
     image: img('sigiriya-aerial'), gallery: [img('sigiriya-aerial'), img('kandy'), img('train'), img('leopard'), img('galle')],
     badges: ['Bestseller'], freeCancel: true, isPackage: true,
-    summary: 'Sigiriya, Kandy, Ella, Yala and Galle in one smooth week — hotels, driver and entries included.',
-    highlights: ['6 nights in hand-picked 4★ hotels', 'Private air-conditioned car with driver-guide', 'Kandy to Ella train ride', 'Yala safari and Galle Fort'],
+    summary: 'Sigiriya, Kandy, Ella, Yala and Galle in seven days. Hotels, a private driver and entry tickets are all included.',
+    highlights: ['6 nights in 4★ hotels we’ve stayed in ourselves', 'Private air-conditioned car with driver-guide', 'Kandy to Ella train ride', 'Yala safari and Galle Fort'],
     includes: ['Accommodation with breakfast', 'Private driver-guide', 'All transfers', 'Entrance tickets listed', '24/7 local support'], excludes: ['International flights', 'Visa', 'Lunch & dinner'],
     itinerary: [
       { time: 'Day 1', title: 'Airport → Sigiriya', text: 'Meet at Bandaranaike Airport and transfer to the Cultural Triangle.' },
@@ -246,7 +246,7 @@ export const tours = [
     price: 1150, rating: 4.8, reviews: 384,
     image: img('tea'), gallery: [img('tea'), img('tea-picking'), img('mirissa'), img('whale')],
     badges: [], freeCancel: true, isPackage: true,
-    summary: 'Slow travel through misty tea estates followed by five days on the southern beaches.',
+    summary: 'A slower trip: five days up in tea country, then five days on the south coast doing very little.',
     highlights: ['Stay in a colonial tea-planter bungalow', 'Tea plucking with local families', 'Whale watching in Mirissa', 'Boutique beach villa'],
     includes: ['Accommodation with breakfast', 'Private driver', 'Activities listed'], excludes: ['Flights', 'Visa'],
     itinerary: [],
@@ -258,7 +258,7 @@ export const tours = [
     price: 560, rating: 4.7, reviews: 215,
     image: img('elephants'), gallery: [img('elephants'), img('leopard'), img('whale')],
     badges: ['New'], freeCancel: false, isPackage: true,
-    summary: 'Minneriya, Udawalawe and Yala safaris with eco-lodge stays.',
+    summary: 'Safaris in Minneriya, Udawalawe and Yala, staying in small eco-lodges near each park.',
     highlights: ['4 safaris in 3 parks', 'Eco-lodges and tented camp', 'Elephant Transit Home visit'],
     includes: ['Accommodation full board', 'Safaris and park fees', 'Driver-naturalist'], excludes: ['Flights'],
     itinerary: [],
@@ -266,9 +266,14 @@ export const tours = [
 ]
 
 export const testimonials = [
-  { name: 'Emma W.', country: 'United Kingdom', text: 'Our driver-guide Chaminda made the whole week effortless. Every hotel was lovely and the train ride was unforgettable.', tour: 'Classic Sri Lanka: 7-Day Round Tour', rating: 5 },
-  { name: 'Lukas M.', country: 'Germany', text: 'We saw three leopards in Yala! Booking was simple and the pickup was right on time.', tour: 'Yala Leopard Safari', rating: 5 },
-  { name: 'Priya & Arjun', country: 'Australia', text: 'They tailored our honeymoon perfectly — tea country, then a private villa by the beach. Couldn’t have asked for more.', tour: 'Tailor-made honeymoon', rating: 5 },
+  { name: 'Emma W.', country: 'United Kingdom', date: 'Oct 2026', text: 'Chaminda drove us for the whole week and by day three he felt like family. He knew which roadside stalls had the best rotti and always got us to Sigiriya before the tour buses.', tour: 'Classic Sri Lanka: 7-Day Round Tour', rating: 5 },
+  { name: 'Lukas M.', country: 'Germany', date: 'Sep 2026', text: 'Three leopards in one morning. Our tracker spotted the first one from about 200 metres away, I still don’t know how. Pickup was at 5am sharp.', tour: 'Yala Leopard Safari', rating: 5 },
+  { name: 'Priya & Arjun', country: 'Australia', date: 'Aug 2026', text: 'We asked for something quiet for our honeymoon. They put us in a tea bungalow for three nights, then a small villa near Tangalle. We barely saw another tourist.', tour: 'Tailor-made honeymoon', rating: 5 },
+  { name: 'Sophie L.', country: 'France', date: 'Nov 2026', text: 'We started climbing at 7 and had the top almost to ourselves. Our guide told us the story behind every fresco. Lunch at the village house was the best rice and curry of the trip.', tour: 'Sigiriya & Dambulla Day Trip', rating: 5 },
+  { name: 'Daniel K.', country: 'Canada', date: 'Jul 2026', text: 'Trying to get these tickets ourselves was a nightmare, so we booked here. Seats were ready, someone met us at Kandy station, and a driver was waiting in Ella.', tour: 'Kandy to Ella Train Ride', rating: 5 },
+  { name: 'Mei T.', country: 'Singapore', date: 'Mar 2026', text: 'We saw two blue whales and a pod of dolphins. Took one star off because the sea was rough and half the boat was seasick, but the crew handled it well. Take the tablets!', tour: 'Mirissa Whale Watching', rating: 4 },
+  { name: 'James & Olivia', country: 'United States', date: 'Feb 2026', text: 'We had a lot of questions about travelling with a 6 and an 8 year old, and Nadeesha answered all of them on WhatsApp before we paid anything. The kids still talk about the elephants.', tour: 'Wildlife Explorer: 5 Days', rating: 5 },
+  { name: 'Hannah R.', country: 'Netherlands', date: 'Jan 2026', text: 'Good first night in Colombo. We ate far too much, and the isso vadai at the Galle Face stall was the highlight. Go hungry.', tour: 'Colombo Street Food Tour', rating: 5 },
 ]
 
 export const getTour = (id) => tours.find((t) => t.id === id)

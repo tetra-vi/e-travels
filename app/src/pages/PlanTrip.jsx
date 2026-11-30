@@ -20,9 +20,9 @@ export default function PlanTrip() {
         <div className="container narrow">
           <div className="success">
             <span className="success__icon"><Icon name="check" size={34} /></span>
-            <h1>Thank you, {form.name.split(' ')[0] || 'traveller'}!</h1>
-            <p className="lead">A local travel designer will send your personalised Sri Lanka itinerary to <b>{form.email}</b> within 24 hours.</p>
-            <Link to="/explore" className="btn btn--primary">Browse experiences meanwhile <Icon name="arrow" size={16} /></Link>
+            <h1>Thanks, {form.name.split(' ')[0] || 'and welcome'}.</h1>
+            <p className="lead">We’ll email a first draft of your trip to <b>{form.email}</b>, usually within a day.</p>
+            <Link to="/explore" className="btn btn--primary">Browse day trips while you wait <Icon name="arrow" size={16} /></Link>
           </div>
         </div>
       </div>
@@ -33,13 +33,13 @@ export default function PlanTrip() {
     <div className="page">
       <div className="container plan">
         <div className="plan__intro">
-          <span className="eyebrow">Tailor-made holidays</span>
-          <h1>Let’s design your perfect Sri Lanka trip.</h1>
-          <p className="lead">Share a few details and our on-island experts will build a day-by-day itinerary with hotels, private driver and experiences — no obligation, free of charge.</p>
+          <span className="eyebrow">Tailor-made trips</span>
+          <h1>Tell us what you’d like, and we’ll plan it.</h1>
+          <p className="lead">Fill in what you can. We’ll come back with a day-by-day plan with hotels, a driver and things to do. You don’t pay anything until you’re happy with it.</p>
           <ul className="plan__steps">
-            <li><span>1</span><div><b>Tell us your wishes</b><small>Dates, interests and travel style</small></div></li>
-            <li><span>2</span><div><b>Receive your itinerary</b><small>Within 24 hours, refined until it’s perfect</small></div></li>
-            <li><span>3</span><div><b>Book & relax</b><small>Pay a small deposit; we handle the rest</small></div></li>
+            <li><span>1</span><div><b>Tell us the basics</b><small>When you’re coming and what you like</small></div></li>
+            <li><span>2</span><div><b>Get a plan back</b><small>Usually within a day. Change it as much as you like</small></div></li>
+            <li><span>3</span><div><b>Pay a deposit</b><small>We book everything and send you the details</small></div></li>
           </ul>
           <img src={img('tea-picking')} alt="Tea plantation in Nuwara Eliya" className="plan__img" />
         </div>
@@ -88,9 +88,9 @@ export default function PlanTrip() {
             <label className="field"><span>Email</span><input type="email" required value={form.email} onChange={(e) => set('email', e.target.value)} placeholder="you@example.com" /></label>
             <label className="field"><span>Country</span><input value={form.country} onChange={(e) => set('country', e.target.value)} placeholder="United Kingdom" /></label>
           </div>
-          <label className="field"><span>Anything else?</span><textarea rows={4} value={form.notes} onChange={(e) => set('notes', e.target.value)} placeholder="Honeymoon, dietary needs, must-see places…" /></label>
+          <label className="field"><span>Anything else?</span><textarea rows={4} value={form.notes} onChange={(e) => set('notes', e.target.value)} placeholder="e.g. It’s our honeymoon, we don’t eat meat, and we really want to see a leopard" /></label>
           <button className="btn btn--primary btn--block">Send my request <Icon name="arrow" size={16} /></button>
-          <small className="muted center">We reply within 24 hours. Your details are never shared.</small>
+          <small className="muted center">We only use your details to plan your trip.</small>
         </form>
       </div>
     </div>

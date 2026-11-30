@@ -10,8 +10,8 @@ export default function Destinations() {
       <div className="container">
         <div className="page-head">
           <span className="eyebrow">Destinations</span>
-          <h1>So much island, so little time.</h1>
-          <p className="lead">From ancient rock fortresses to misty tea country and wild southern beaches — pick a place to start exploring.</p>
+          <h1>Where to go in Sri Lanka</h1>
+          <p className="lead">The island is small, but the drives are slow, so most people pick four or five places. Here are the ones we send people to most.</p>
         </div>
         <div className="dest-grid">
           {destinations.map((d, i) => {
@@ -65,13 +65,13 @@ export function DestinationDetail() {
             <div className="tour-grid">{list.map((t) => <TourCard key={t.id} tour={t} />)}</div>
           ) : (
             <div className="empty">
-              <p className="muted">New experiences in {d.name} are coming soon. Ask us to include it in a tailor-made trip!</p>
+              <p className="muted">We don’t have day trips listed in {d.name} yet, but we can add it to a tailor-made trip.</p>
               <Link to="/plan" className="btn btn--primary">Plan a custom trip</Link>
             </div>
           )}
         </section>
         <section className="section">
-          <div className="section-head"><div><span className="eyebrow">Keep exploring</span><h2>Nearby & popular</h2></div></div>
+          <div className="section-head"><div><span className="eyebrow">Keep exploring</span><h2>Other places to consider</h2></div></div>
           <div className="dest-row dest-row--4">
             {others.map((o) => (
               <Link key={o.slug} to={`/destinations/${o.slug}`} className="dest-card">

@@ -7,9 +7,9 @@ import { useStore } from '../context/StoreContext.jsx'
 import NotFound from './NotFound.jsx'
 
 const sampleReviews = [
-  { name: 'Sophie', country: 'France', date: 'October 2026', rating: 5, text: 'Our guide was knowledgeable, funny and patient. Everything was perfectly organised from pickup to drop-off.' },
-  { name: 'Daniel', country: 'Canada', date: 'September 2026', rating: 5, text: 'Worth every cent. Starting early meant we had the best spots almost to ourselves.' },
-  { name: 'Mei', country: 'Singapore', date: 'August 2026', rating: 4, text: 'Beautiful experience. Bring a hat and lots of water — it gets hot by midday!' },
+  { name: 'Sophie', country: 'France', date: 'October 2026', rating: 5, text: 'Our guide Kasun was funny and very patient with my mum, who is slow on stairs. Pickup was on time and he stopped for king coconuts on the way back.' },
+  { name: 'Daniel', country: 'Canada', date: 'September 2026', rating: 5, text: 'Starting early was the right call. By 10 the crowds had arrived and we were already on our way down.' },
+  { name: 'Mei', country: 'Singapore', date: 'August 2026', rating: 4, text: 'Really enjoyed it. Bring a hat and more water than you think you need, as it gets very hot by midday.' },
 ]
 
 function Stepper({ label, sub, value, min = 0, max = 15, onChange }) {
@@ -155,7 +155,7 @@ export default function TourDetail() {
 
             <div className="facts">
               {tour.freeCancel && <div><Icon name="refresh" /><span><b>Free cancellation</b><small>Cancel up to 24 hours in advance for a full refund</small></span></div>}
-              <div><Icon name="calendar" /><span><b>Reserve now & pay later</b><small>Keep your travel plans flexible</small></span></div>
+              <div><Icon name="calendar" /><span><b>Reserve now & pay later</b><small>Hold your spot now and pay nearer the time</small></span></div>
               <div><Icon name="clock" /><span><b>Duration {tour.duration}</b><small>Check availability to see starting times</small></span></div>
               <div><Icon name="users" /><span><b>Live tour guide</b><small>English, German, French</small></span></div>
             </div>
