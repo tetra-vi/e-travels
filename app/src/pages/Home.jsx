@@ -5,10 +5,11 @@ import SearchBar from '../components/SearchBar.jsx'
 import TourCard, { Stars } from '../components/TourCard.jsx'
 import { categories, destinations, testimonials, tours } from '../data/catalog.js'
 import { useStore } from '../context/StoreContext.jsx'
+import ContactSection from '../components/ContactSection.jsx'
 
 function SectionHead({ eyebrow, title, action, children }) {
   return (
-    <div className="section-head">
+    <div className="section-head reveal">
       <div>
         <span className="eyebrow">{eyebrow}</span>
         <h2>{title}</h2>
@@ -79,8 +80,8 @@ export default function Home() {
             title="What kind of trip are you dreaming of?"
           />
           <div className="cat-grid">
-            {categories.map((c) => (
-              <Link key={c.id} to={`/explore?category=${c.id}`} className="cat-card">
+            {categories.map((c, i) => (
+              <Link key={c.id} to={`/explore?category=${c.id}`} className="cat-card reveal" style={{ '--d': `${i * 60}ms` }}>
                 <span className="cat-card__icon"><Icon name={c.icon} size={26} /></span>
                 <span>
                   <b>{c.short}</b>
@@ -102,8 +103,8 @@ export default function Home() {
             action={<Link to="/destinations" className="btn btn--ghost btn--sm">All destinations <Icon name="arrow" size={16} /></Link>}
           />
           <div className="dest-row">
-            {destinations.slice(0, 5).map((d) => (
-              <Link key={d.slug} to={`/destinations/${d.slug}`} className="dest-card">
+            {destinations.slice(0, 5).map((d, i) => (
+              <Link key={d.slug} to={`/destinations/${d.slug}`} className="dest-card reveal" style={{ '--d': `${i * 70}ms` }}>
                 <img src={d.image} alt={d.name} loading="lazy" />
                 <div className="dest-card__body">
                   <span>
@@ -134,8 +135,8 @@ export default function Home() {
             ))}
           </div>
           <div className="tour-grid">
-            {top.map((t) => (
-              <TourCard key={t.id} tour={t} />
+            {top.map((t, i) => (
+              <TourCard key={t.id} tour={t} delay={(i % 4) * 70} />
             ))}
           </div>
         </div>
@@ -144,7 +145,7 @@ export default function Home() {
       {/* FEATURED PACKAGE + WHY */}
       <section className="section">
         <div className="container split">
-          <Link to={`/tour/${featured.id}`} className="feature">
+          <Link to={`/tour/${featured.id}`} className="feature reveal">
             <div className="feature__media">
               <img src="/img/train.jpg" alt="Hill country train" />
             </div>
@@ -164,7 +165,7 @@ export default function Home() {
               </div>
             </div>
           </Link>
-          <div className="why">
+          <div className="why reveal" style={{ '--d': '100ms' }}>
             <span className="eyebrow">Why EzyTravels?</span>
             <h3>Travel Sri Lanka without the headache.</h3>
             <div className="why__grid">
@@ -186,7 +187,7 @@ export default function Home() {
       {/* TESTIMONIALS + NEWSLETTER */}
       <section className="section">
         <div className="container split split--wide">
-          <div className="panel">
+          <div className="panel reveal">
             <span className="eyebrow">Travellers love EzyTravels</span>
             <h3>Real stories. Happier travellers.</h3>
             <div className="testi-grid">
@@ -213,10 +214,17 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CONTACT */}
+      <section className="section" id="contact">
+        <div className="container">
+          <ContactSection compact />
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta">
+          <div className="cta reveal">
             <img src="/img/little-adams.jpg" alt="" />
             <div className="cta__content">
               <span className="eyebrow eyebrow--light">Tailor-made holidays</span>
@@ -239,7 +247,7 @@ function Newsletter() {
   const [email, setEmail] = useState('')
   const [done, setDone] = useState(false)
   return (
-    <div className="newsletter">
+    <div className="newsletter reveal" style={{ '--d': '100ms' }}>
       <img src="/img/mirissa.jpg" alt="" />
       <div className="newsletter__body">
         <h3>Your next adventure might be one email away.</h3>

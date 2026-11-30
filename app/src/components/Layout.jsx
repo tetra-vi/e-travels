@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import Icon from './Icon.jsx'
 import { currencies, useStore } from '../context/StoreContext.jsx'
+import { contact, whatsappLink } from '../config.js'
 
 export function Logo({ light = false }) {
   return (
@@ -22,6 +23,7 @@ const links = [
   { to: '/explore?category=package', label: 'Packages' },
   { to: '/plan', label: 'Tailor-made' },
   { to: '/about', label: 'About' },
+  { to: '/contact', label: 'Contact' },
 ]
 
 export function Navbar() {
@@ -122,9 +124,14 @@ export function Footer() {
           <Logo />
           <p>Sri Lanka tours, activities and tailor-made holidays — booked in minutes, run by local experts.</p>
           <div className="footer__social">
-            {['instagram', 'facebook', 'youtube'].map((s) => (
-              <a key={s} href="#" className="icon-btn" aria-label={s}>
-                <Icon name={s} size={18} />
+            {[
+              ['instagram', 'Instagram', '#'],
+              ['facebook', 'Facebook', '#'],
+              ['youtube', 'YouTube', '#'],
+              ['whatsapp', 'WhatsApp', whatsappLink()],
+            ].map(([icon, label, href]) => (
+              <a key={icon} href={href} className={`social social--${icon}`} aria-label={label} target="_blank" rel="noopener noreferrer">
+                <Icon name={icon} size={18} />
               </a>
             ))}
           </div>
@@ -139,6 +146,7 @@ export function Footer() {
         <div>
           <h4>Company</h4>
           <Link to="/about">About us</Link>
+          <Link to="/contact">Contact us</Link>
           <a href="#">Become a partner</a>
           <a href="#">Careers</a>
           <a href="#">Travel blog</a>
@@ -148,7 +156,9 @@ export function Footer() {
           <a href="#">Help centre</a>
           <a href="#">Cancellation policy</a>
           <a href="#">Visa & ETA info</a>
-          <a href="#"><Icon name="phone" size={14} /> +94 11 000 0000</a>
+          <a href={`tel:${contact.phone}`}><Icon name="phone" size={14} /> {contact.phoneDisplay}</a>
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={14} /> WhatsApp us</a>
+          <a href={`mailto:${contact.email}`}><Icon name="mail" size={14} /> {contact.email}</a>
         </div>
       </div>
       <div className="container footer__bottom">

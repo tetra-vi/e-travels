@@ -32,11 +32,11 @@ export function WishButton({ id, className = '' }) {
   )
 }
 
-export default function TourCard({ tour, layout = 'grid' }) {
+export default function TourCard({ tour, layout = 'grid', delay = 0 }) {
   const { price } = useStore()
   const dest = getDestination(tour.destination)
   return (
-    <Link to={`/tour/${tour.id}`} className={`tour-card tour-card--${layout}`}>
+    <Link to={`/tour/${tour.id}`} className={`tour-card tour-card--${layout} reveal`} style={{ '--d': `${delay}ms` }}>
       <div className="tour-card__media">
         <img src={tour.image} alt={tour.title} loading="lazy" />
         <WishButton id={tour.id} />
