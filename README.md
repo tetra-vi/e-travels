@@ -1,6 +1,6 @@
 # EzyTravels
 
-Frontend for **EzyTravels**, a marketplace where inbound travellers book Sri Lanka tours, activities and multi-day holiday packages. It's modelled on GetYourGuide, with a clean light theme based on `inspiration.jpg`.
+Frontend for **EzyTravels**, a marketplace where inbound travellers book Sri Lanka tours, activities and multi-day holiday packages. It's modelled on GetYourGuide, with a clean light theme based on a design reference the client supplied.
 
 > **Status:** frontend only. Tours, prices and reviews are mock data. Bookings, forms and the newsletter run only in the browser; nothing is sent to a server and no payments are taken.
 
@@ -40,6 +40,7 @@ npm run dev       # http://localhost:5173
 | `/destinations`, `/destinations/:slug` | Destination grid and destination pages |
 | `/plan` | Tailor-made trip request form |
 | `/cart` | Cart → traveller details → confirmation (demo) |
+| `/contact` | "Talk to us" contact channels, message form and FAQs |
 | `/wishlist`, `/about` | Saved experiences, company info |
 
 ## Project structure
@@ -49,12 +50,12 @@ npm run dev       # http://localhost:5173
 ├── app/                      React application
 │   ├── public/img/           Destination photos (see CREDITS.md)
 │   └── src/
+│       ├── config.js         Contact details: WhatsApp, phone, email, address (placeholders)
 │       ├── data/catalog.js   Mock tours, destinations, categories, testimonials
 │       ├── context/          StoreContext: wishlist, cart, currency (saved in localStorage)
-│       ├── components/       Layout (navbar/footer), TourCard, SearchBar, Icon
+│       ├── components/       Layout (navbar/footer), TourCard, SearchBar, ContactSection, Motion (scroll reveal, WhatsApp button), Icon
 │       ├── pages/            One file per route
 │       └── index.css         Design tokens and all styles
-├── inspiration.jpg           Design reference from the client
 ├── CREDITS.md                Photo attribution and licences
 └── README.md
 ```

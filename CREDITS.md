@@ -28,5 +28,3 @@ All photos in `app/public/img/` come from [Wikimedia Commons](https://commons.wi
 | `whale.jpg` | [Mirissa, whale watching, blue whale (6917912897).jpg](https://commons.wikimedia.org/wiki/File:Mirissa,_whale_watching,_blue_whale_(6917912897).jpg) | Arian Zwegers | CC BY 2.0 |
 
 The images are 1280 px versions of the originals. Apart from that resize they are unchanged.
-
-`inspiration.jpg` in the repo root is a design reference the client supplied. It is not used on the site.
